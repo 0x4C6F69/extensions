@@ -14,7 +14,7 @@ export default async function tesseractOcr(imagePath: string, lang: string) {
   const config = {
     lang,
     oem: 1,
-    psm: 3,
+    psm: 6,
     binary: getPreferenceValues<Preferences>().tesseract_path,
   };
 
